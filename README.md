@@ -1,12 +1,48 @@
-# React + Vite
+#  Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Todo List application** built using **React + Vite**.  
+This app helps users manage daily tasks efficiently with a clean UI and theme support.
 
-Currently, two official plugins are available:
+##  Features
+- Add and delete tasks
+- Mark tasks as completed
+- Light / Dark theme toggle
+- Global state management using React Context API
+- Responsive and user-friendly UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Tech Stack
+- React
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+##  Project Structure
+ src/
+ ┣ components/
+ ┃ ┣ TodoForm.jsx
+ ┃ ┣ TodoItem.jsx
+ ┃ ┗ Themebtn.jsx
+ ┣ context/
+ ┃ ┣ TodoProvider.jsx
+ ┃ ┗ ThemeProvider.jsx
+ ┣ App.jsx
+ ┣ main.jsx
+ ┗ index.css
+##  Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+  ```bash
+  git clone https://github.com/ritu03782/todolist.git
+2. Install dependencies
+  bash
+  Copy code
+  npm install
+3. Run the project
+  bash
+  Copy code
+  npm run dev
+
+ Author
+- Ritu Singh
+- Frontend Developer Intern Aspirant
