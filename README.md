@@ -35,5 +35,4 @@ Ritu Singh
 Frontend Developer Intern Aspirant
 
 
-git commit -m "Fix README formatting"
-git push
+
